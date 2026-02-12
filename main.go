@@ -111,10 +111,10 @@ func countLines(path string, c *uint64) {
 
 func parseIgnore(input string) (exts map[string]struct{}, dirs map[string]struct{}) {
 	exts = map[string]struct{}{
-		".exe": {}, ".bin": {}, ".dll": {}, ".so": {}, ".out": {}, ".map": {},
+		".exe": {}, ".bin": {}, ".dll": {}, ".so": {}, ".out": {}, ".map": {}, ".md": {}, ".gitignore": {},
 	}
 	dirs = map[string]struct{}{
-		".git": {},
+		".git": {}, "logs": {}, "bin": {}, "target": {}, "public": {},
 	}
 
 	for _, item := range strings.Split(input, ",") {
